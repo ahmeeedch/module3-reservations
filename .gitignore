@@ -1,0 +1,23 @@
+*.avant_*
+data_avant_test_*/
+data_avec_test/
+data/sauvegardes/
+exports/
+*.gguf
+ia/llm/
+ia/llm/llama.cpp/
+ia/llm/modele.gguf
+ia/vocal/modele/
+# module 3 : fichiers lourds ou generes
+*.o
+*.pyc
+__pycache__/
+reservation_app
+*.tar.gz
+test_api
+test_carte
+test_ia
+tests/test_module3
+vosk-model*/
+*.zip
+ancien_src*/

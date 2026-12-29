@@ -1,0 +1,10 @@
+MODULE RESERVATIONS - version de Wissem, sans changement
+
+Son module était déjà complet : rien n'a été ajouté.
+
+Compiler et lancer (depuis ce dossier) :
+    make -C src
+    ./reservation_app
+
+Il faut libglade : sudo apt install libglade2-dev
+L'assistant (Python) est facultatif, le reste marche sans lui.
